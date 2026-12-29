@@ -1,0 +1,4 @@
+>pss:102456069 K28202 dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit KCP2 | (RefSeq) KRTCAP2; dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit KCP2 (A)
+MAVGTGTSLVLSSLLSLLLFAGMQMYSKQLASTEWLTIQGGLLGSALFIFSLTAFNNLES
+LVFGKGFQAKIFPEILLCLLLALFASGLIHRVCVTTCFIFSMIGLYYINKISSTLYQSTA
+PMAAPTKAVGKGKKRT

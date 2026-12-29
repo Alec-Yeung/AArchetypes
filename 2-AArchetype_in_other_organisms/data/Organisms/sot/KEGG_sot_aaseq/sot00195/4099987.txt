@@ -1,0 +1,2 @@
+>sot:4099987 K02696 photosystem I subunit VIII | (RefSeq) psaI, SotuCp031; photosystem I subunit VIII (A)
+MTNLNLPSIFVPLVGLVFPAIAMASLFLHVQKNKIV

@@ -1,0 +1,4 @@
+>tai:Taci_1554 K05881 phosphoenolpyruvate---glycerone phosphotransferase subunit DhaM [EC:2.7.1.121] | (GenBank) dihydroxyacetone kinase, phosphotransfer subunit (A)
+MIGILVVSHSPKAAQGISEIASAMSQGSVPVVGVGGSEDGGLGTSVPAIYEALTELLDRC
+DGVVVVPDLGSAVLSARAALEMLPQPDRVVIADGPVLEGAMMGAVQASVGSGLDEVARTV
+FEARNLEKSKR

@@ -1,0 +1,3 @@
+>mja:MJ_0853 K00583 tetrahydromethanopterin S-methyltransferase subunit G [EC:7.2.1.4] | (GenBank) N5-methyl-tetrahydromethanopterin:coenzyme M methyltransferase, subunit G (mtrG) (A)
+MSEDEKLPQVIMDPADYEALKKRLDELEKKVENTNAELFQLAGKKVGRDIGILYGLVIGI
+ILSYILPALIKIIQILSLKVLVQQ

@@ -1,0 +1,4 @@
+>phu:Phum_PHUM419850 K13758 retinal rod rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase subunit delta | (RefSeq) restnal rod rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase, putative (A)
+MEDTSVTRSEDILSGFQVNWMNLRDVDTGKILWQGNEDLSIPDVEHEARVPKKILKCRAV
+SREINFSSVEQMKKFRLEQKILFKNRCLEEWFFEFGFVIPNSTNTWQSLIEAAPESQMMP
+ANVLNGNVVIETKFFDDELLVCTSRVRLYYV

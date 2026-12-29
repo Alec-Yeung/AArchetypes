@@ -1,0 +1,3 @@
+>xla:735078 K02153 V-type H+-transporting ATPase subunit e | (RefSeq) atp6v0e2.S, atp6v0e2, atp6v0e2a, atp6v0e2l; ATPase, H+ transporting V0 subunit e2 S homeolog (A)
+MTAHSFTVPMIIFTTFWGLIGIAAPWFVPKGPNRGVIITMLVTTAVCCYVFWLVAILAQL
+NPLFGPQLKNDTIWYVRFLWE

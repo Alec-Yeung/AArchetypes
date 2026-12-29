@@ -1,0 +1,3 @@
+>syn:ssl2296 K01724 4a-hydroxytetrahydrobiopterin dehydratase [EC:4.2.1.96] | (GenBank) dcoH; pterin-4a-carbinolamine dehydratase (A)
+MATPQRLTDPEIQTALGELGGWSLQGNKLHRQFKFANFNQAFGFMTRLALVAETLNHHPE
+WSNVYNRVTIDLTTHDAGGITELDVKFATKANSFAD

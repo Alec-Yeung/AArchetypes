@@ -1,0 +1,2 @@
+>syn:smr0001 K02718 photosystem II PsbT protein | (GenBank) psbT; photosystem II PsbT protein (A)
+MESVAYILVLTMALAVLFFAIAFREPPRIEK

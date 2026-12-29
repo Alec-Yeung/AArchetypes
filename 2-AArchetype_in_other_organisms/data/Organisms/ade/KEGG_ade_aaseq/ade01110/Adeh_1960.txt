@@ -1,0 +1,3 @@
+>ade:Adeh_1960 K00176 2-oxoglutarate ferredoxin oxidoreductase subunit delta [EC:1.2.7.3] | (GenBank) 2-oxoglutarate ferredoxin oxidoreductase, delta subunit (A)
+MSATSPAAKKDRKFRGVVVINRETCKGCAFCVEFCPLGALELESDYNAKGYHPPFLAKPE
+LCNGCDMCGHFCPDFSIYGYREKLEQVAA

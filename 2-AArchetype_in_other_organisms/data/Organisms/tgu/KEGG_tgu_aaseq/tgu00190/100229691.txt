@@ -1,0 +1,3 @@
+>tgu:100229691 K02270 cytochrome c oxidase subunit 7a | (RefSeq) COX7A2; cytochrome c oxidase subunit VIIa polypeptide 2 (liver) (A)
+MWRNVQALCRISQRTISTASRRQLDNRVSENQKLFQEDNGLPVHLKGGAKDSMLYRTTAG
+LTLLGTMYAVYYLLVSSMPKKPN

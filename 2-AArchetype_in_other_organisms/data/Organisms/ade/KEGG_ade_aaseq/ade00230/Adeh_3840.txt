@@ -1,0 +1,3 @@
+>ade:Adeh_3840 K23264 phosphoribosylformylglycinamidine synthase subunit PurS [EC:6.3.5.3] | (GenBank) phosphoribosylformylglycinamidine synthetase PurS (A)
+MAKKARVYVTLKRGVLDPQGSAVNRALHAMGYGEVSDVRLGKFIEVALDEQLPEAEARRR
+LEEMCRKLLANTVIEDFRIEL

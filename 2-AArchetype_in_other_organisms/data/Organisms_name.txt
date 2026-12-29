@@ -1,0 +1,74 @@
+Homo sapiens 
+Pan troglodytes 
+Mus musculus 
+Danio rerio
+Xenopus laevis
+Ciona intestinalis
+Taeniopygia guttata
+Gallus gallus
+Alligator mississippiensis
+Pelodiscus sinensis
+Nematostella vectensis
+Daphnia magna
+Drosophila melanogaster 
+Pediculus humanus
+Lingula anatina
+Caenorhabditis elegans 
+Lottia gigantea
+Schistosoma mansoni
+Amphimedon queenslandica
+Debaryomyces hansenii
+Saccharomyces cerevisiae 
+Aspergillus nidulans 
+Cryptococcus deneoformans
+Coprinopsis cinerea
+Encephalitozoon cuniculi
+Arabidopsis thaliana 
+Coffea arabica
+Solanum tuberosum
+Chlamydomonas reinhardtii 
+Phaeodactylum tricornutum
+Mycobacterium tuberculosis 
+Chthonomonas calidirosea
+Bacillus subtilis 
+Dehalococcoides mccartyi
+Mycoplasma mycoides 
+Bdellovibrio bacteriovorus
+Helicobacter pylori
+Chlamydia trachomatis
+Escherichia coli 
+Borreliella burgdorferi
+Geobacter sulfurreducens
+Opitutus terrae
+Deinococcus radiodurans
+Thermotoga maritima
+Thermanaerovibrio acidaminovorans
+Methanocaldococcus jannaschii
+Thermoplasma acidophilum
+Nitrosopumilus maritimus
+Aeropyrum pernix
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

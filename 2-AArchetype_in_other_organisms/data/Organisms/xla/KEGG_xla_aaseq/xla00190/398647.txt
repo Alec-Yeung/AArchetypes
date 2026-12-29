@@ -1,0 +1,4 @@
+>xla:398647 K02155 V-type H+-transporting ATPase 16kDa proteolipid subunit | (RefSeq) atp6v0c.L, atp6c, atp6l, atp6v0c, atpl, ductin, vatl, vma3, xduct; ATPase, H+ transporting, lysosomal 16kDa, V0 subunit c L homeolog (A)
+MSVETASAPEYSAFFAVMGASSAMVFSALGAAYGTAKSGTGIAAMSVMRPELIMKSIIPV
+VMAGIIAIYGLVVAVLIANSLTQTITLYKSFLQLGAGLSVGLSGLAAGFAIGIVGDAGVR
+GTAQQPRLFVGMILILIFAEVLGLYGLIVALILSTK

@@ -1,0 +1,2 @@
+>tgu:100190396 K00419 ubiquinol-cytochrome c reductase subunit 9 | (RefSeq) UQCR10; cytochrome b-c1 complex subunit 9 (A)
+MVLLRQVYASLFRRSSTFALSIVLGAVLFERAFDQGADALFEQLNEGKLWKHIKHKYEN

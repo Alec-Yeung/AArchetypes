@@ -1,0 +1,3 @@
+>dre:336118 K02272 cytochrome c oxidase subunit 7c | (RefSeq) cox7c; cytochrome c oxidase subunit 7C, mitochondrial (A)
+MLGQAVRRFATSAVRSSHYAEGPGKNLPFSVENKWRLLGMMVLFFGSGFAFPFIVVRHQI
+LKK

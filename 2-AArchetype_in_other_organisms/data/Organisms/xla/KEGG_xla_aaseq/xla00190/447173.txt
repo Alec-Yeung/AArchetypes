@@ -1,0 +1,3 @@
+>xla:447173 K02266 cytochrome c oxidase subunit 6a | (RefSeq) cox6a1.S, cox6a, cox6a1, cox6a1-a, cox6a1-b, cox6a1b, cox6al; cytochrome c oxidase subunit 6A1 S homeolog (A)
+MASLGRLSGILRRSLPIRGRLFSAAAEQEHAGAVRTWKILSYVVALPGVAVCMLNVYLKM
+QHHSHENPEFIPYEHLRIRTKRFPWGDGDKSLFHNAHVNALPNGYEESEH

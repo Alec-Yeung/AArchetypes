@@ -1,0 +1,2 @@
+>syn:sml0008 K02697 photosystem I subunit IX | (GenBank) psaJ; photosystem I subunit IX (A)
+MDGLKSFLSTAPVMIMALLTFTAGILIEFNRFYPDLLFHP

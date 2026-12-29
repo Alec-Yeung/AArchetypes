@@ -1,0 +1,2 @@
+>cre:ChreCp051 K02710 photosystem II PsbI protein | (RefSeq) psbI; photosystem II protein I (A)
+MLTLKIFVYTVVTFFVCLFIFGFLSNDPARNPGKNLD

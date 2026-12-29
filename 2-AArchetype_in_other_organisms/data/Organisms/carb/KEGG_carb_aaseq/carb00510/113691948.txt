@@ -1,0 +1,3 @@
+>carb:113691948 K09659 dolichol-phosphate mannosyltransferase subunit 3 | (RefSeq) dolichol-phosphate mannose synthase subunit 3 (A)
+MKHILKILALLVAISACWIGLLQVSVIPESYTWLLPLYFIVSLGCYGILMVGVGLMQFPT
+CPQEALLLHQDILEAKDFLKNKGVDVGSN

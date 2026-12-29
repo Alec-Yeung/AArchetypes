@@ -1,0 +1,3 @@
+>lak:106163239 K03951 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 7 | (RefSeq) NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 7-like (A)
+MAPRAGSIEPPTLPMGIHHKLSANAYCTRDARRLVKPPVVSFTAVTGTKSLPSGLAAEEE
+MVQESKEEPANQLPPVPGRMYNFDHPIDQPIKEVIYKPF

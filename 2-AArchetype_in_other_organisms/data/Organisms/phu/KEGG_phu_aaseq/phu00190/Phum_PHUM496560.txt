@@ -1,0 +1,3 @@
+>phu:Phum_PHUM496560 K02260 cytochrome c oxidase assembly protein subunit 17 | (RefSeq) cytochrome C oxidase copper chaperone, putative (A)
+MNVSLTLNLFRNQSFKSAKIFIFMLAIFQNLGSLTLHSAMGVDAEISRGNKSIPIGPDGK
+KLKPCCACPETKKERDAW

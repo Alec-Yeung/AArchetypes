@@ -1,0 +1,3 @@
+>hmg:100205950 K03949 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 5 | (RefSeq) NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 5-like (A)
+MTSNIKKVATQLVGISVSKTPRKTLVDLYSQTLSILGSMPASSVYRLQTEEITRKRLETV
+QNEENVILIEEKINCGQIEEVIIQAKDELSLAEKIIEFKPWEPLNEVAPPGQWA

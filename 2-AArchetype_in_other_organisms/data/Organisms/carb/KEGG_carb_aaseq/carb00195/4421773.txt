@@ -1,0 +1,2 @@
+>carb:4421773 K02696 photosystem I subunit VIII | psaI, CoarCp031; (RefSeq) photosystem I subunit VIII (A)
+MITFSFPSIFVPLVGLVFPAIAMASLSLHVQKNKII

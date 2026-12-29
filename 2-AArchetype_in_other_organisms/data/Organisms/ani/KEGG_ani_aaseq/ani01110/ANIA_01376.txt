@@ -1,0 +1,5 @@
+>ani:ANIA_01376 K00551 phosphatidylethanolamine/phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.17 2.1.1.71] | (RefSeq) bifunctional phosphatidyl-N-methylethanolamine N-methyltransferase/phosphatidyl-N-dimethylethanolamine N-methyltransferase (A)
+MTTLSDYVDFSQDSFKYAALSIAFNPIFWNVVARAEYRSHFLTRIFGSPYRGCYFLAITI
+FSLGILRDHIYQQALEDQPYYAPVHQPVLGGALFAVGSVLVLSSMYALGVTGTYLGDYFG
+ILMDAPVTGFPFNVTGSPMYWGSTLNFLGVALYKGKVAGILLTALVFVLYWFALKWEDPF
+TAEIYAKRERERAKSKRGGKNQ

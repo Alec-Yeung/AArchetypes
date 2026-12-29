@@ -1,0 +1,2 @@
+>xla:108700938 K02135 F-type H+-transporting ATPase subunit epsilon | (RefSeq) ATP synthase subunit epsilon, mitochondrial (A)
+MVAYWRQAGLSYIRYSQICAQAVRSALKPQFKVEAEKVAAASVKITKPKKE

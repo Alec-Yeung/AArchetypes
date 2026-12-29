@@ -1,0 +1,3 @@
+>ptrc:PtA15_13A83 K02260 cytochrome c oxidase assembly protein subunit 17 | (RefSeq) uncharacterized protein (A)
+MEAAQTQKVRTPPPEKLKPCCACPETKRVRDDCFLRYGPPDESKESTIKCAELIAAHRAC
+MAQHGFNI

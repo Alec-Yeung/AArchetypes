@@ -1,0 +1,3 @@
+>mja:MJ_0268 K00171 pyruvate ferredoxin oxidoreductase delta subunit [EC:1.2.7.1] | (GenBank) pyruvate ferredoxin oxidoreductase, subunit delta (porD) (A)
+MVTIAAIIYEPGNSIKNKTGTWRTFRPILDNEKCVKCENCYIFCPEGAIQEDENGNFKID
+YDYCKGCLICMNECPVNAITKVREEK

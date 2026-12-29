@@ -1,0 +1,4 @@
+>aqu:100634353 K13758 retinal rod rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase subunit delta | (RefSeq) retinal rod rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase subunit delta-like (A)
+MAELSSGGRIQKILDGFKLNWMNLRDAENGKIMWQSYDNLSVPGVEHEARVPKKILKCSQ
+VSREINFSSEQELTNLRLQQNIYFKDKLIEEWSFEFGFVIPSSTNTWQSIIEAAPESQMI
+PASLLSGNVVIETEFFDGNLLISTSRVRLHYV

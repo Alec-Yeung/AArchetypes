@@ -1,0 +1,3 @@
+>det:DET0725 K00171 pyruvate ferredoxin oxidoreductase delta subunit [EC:1.2.7.1] | (GenBank) porD; pyruvic-ferredoxin oxidoreductase, delta subunit (A)
+MTPGCIVSEPGNASQYKTGDWRSQLPVHNFKKCIKCGLCYVFCPEACINETKEGFFEADL
+FYCKGCGICAHECPTGAIVMKDEEEK

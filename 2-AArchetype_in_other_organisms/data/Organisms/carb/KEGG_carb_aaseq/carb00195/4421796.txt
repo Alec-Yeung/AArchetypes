@@ -1,0 +1,2 @@
+>carb:4421796 K02714 photosystem II PsbM protein | psbM, CoarCp015; (RefSeq) photosystem II protein M (A)
+MEVNILAFIATALFILVPTAFLLIIYVKTVSQNN

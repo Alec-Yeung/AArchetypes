@@ -1,0 +1,2 @@
+>cre:ChreCp063 K02711 photosystem II PsbJ protein | (RefSeq) psbJ; photosystem II reaction center protein J (A)
+MSNTGTTGRIPLWLVGTEEGTLAIGAISCFFYGFLCWFRFFSIIKFKFFV

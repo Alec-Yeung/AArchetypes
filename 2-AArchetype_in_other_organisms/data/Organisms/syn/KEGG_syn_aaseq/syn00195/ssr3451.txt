@@ -1,0 +1,3 @@
+>syn:ssr3451 K02707 photosystem II cytochrome b559 subunit alpha | (GenBank) psbE; cytochrome b559 a subunit (A)
+MSGTTGERPFSDIVTSIRYWVIHSITIPMLFIAGWLFVSTGLAYDAFGTPRPDEYFTQTR
+QELPILQERYDINQEIQEFNQ

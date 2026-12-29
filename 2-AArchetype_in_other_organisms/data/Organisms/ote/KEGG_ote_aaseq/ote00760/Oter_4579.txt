@@ -1,0 +1,3 @@
+>ote:Oter_4579 K00324 proton-translocating NAD(P)+ transhydrogenase subunit alpha [EC:7.1.1.1] | (GenBank) putative NAD(P) transhydrogenase subunit alpha (A)
+MELLLLFFIFTLAGFLGFELIAKVPSQLHTPLMSGANAISGITIVGAMVAAGADDGSWIT
+TVLGTAAVTLAMINVVGGYFVTDRMLGMFKKKGAASAETKKGGVAK

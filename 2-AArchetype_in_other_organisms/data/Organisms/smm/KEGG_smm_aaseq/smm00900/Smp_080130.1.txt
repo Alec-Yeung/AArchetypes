@@ -1,0 +1,7 @@
+>smm:Smp_080130.1 K00587 protein-S-isoprenylcysteine O-methyltransferase [EC:2.1.1.100] | (RefSeq) protein-s-isoprenylcysteine o-methyltransferase,putative (ec 2.1.1.100) (isoprenylcysteine carboxylmethyltransferase) (prenylcysteine carboxyl methyltransferase) (pccmt) (prenylated protein carboxyl methyltransferase) (ppmt) (farnesyl cysteine carboxyl methyltransferase) (fcmt) (A)
+MGIGSSMGRVLSVDPLVSLWSFVCGCTSFLFLLHIDVSSSVLNCIFRSLFLQSCLLMPAL
+LFVVFNINKFVSGVHQCSVFGNFWRAYLLGCVFGLGSFFALESAMMKIQSEFCIFGIYLD
+FLAFFHWSEFYFTSIYNLSNCSLDIYMLTHSSEYLLALTASVLEYWLKHYLSYDVFSSYR
+WSSTVFNCLGFGMCIFGEVLRKLALLTAGGNFNHYVQFEKNRKHQLVTSGVYSWFRHPAY
+VGWFCWCIGTQVLLINPLCLVAYTVVTFIFFKRRIYAEEKALVDFFGENYRKYQKLVSTG
+IPFIHGYVSH

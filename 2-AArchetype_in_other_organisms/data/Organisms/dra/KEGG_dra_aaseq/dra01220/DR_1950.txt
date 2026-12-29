@@ -1,0 +1,3 @@
+>dra:DR_1950 K05710 3-phenylpropionate/trans-cinnamate dioxygenase ferredoxin component | (GenBank) ferredoxin, putative (A)
+MSERVMAGQVAEMPAGFQGEVKVGGVGVVVINYEGEFYALRNNCTHKDFPLLGGDVSSGK
+ITCEKHGGKFELTTGKARALPAVKAVKIYKTEVEGGAVYVSEL

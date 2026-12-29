@@ -1,0 +1,3 @@
+>phu:Phum_PHUM238330 K02153 V-type H+-transporting ATPase subunit e | (RefSeq) vacuolar ATP synthase subunit H, putative (A)
+MGASAVAIAVFTVLWGIVGIFLPIIVPKGPNRGILQVVLILTAVTCWLFWLCCYMAQMNP
+LIGPKLSKATILIMKQYWS

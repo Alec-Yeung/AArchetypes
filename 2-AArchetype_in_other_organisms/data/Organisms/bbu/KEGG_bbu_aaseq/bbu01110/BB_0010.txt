@@ -1,0 +1,4 @@
+>bbu:BB_0010 K00997 holo-[acyl-carrier protein] synthase [EC:2.7.8.7] | (GenBank) holo-[acyl-carrier-protein] synthase (Holo-ACP synthase)(4'-phosphopantetheinyl transferase AcpS) (A)
+MKSIGCDIIKVERFKNFLENKKKMERFFTHKEIENFKLKGGSIIESLAGKFAAKESLIKA
+LSPLLQYKINYTLKDIEVIKSLKGNAEFCLHNEVEKFAIKMNLKLYLTISHEKEYAIAFV
+IVEN

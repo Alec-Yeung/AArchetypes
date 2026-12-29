@@ -1,0 +1,2 @@
+>syn:sml0005 K02712 photosystem II PsbK protein | (GenBank) psbK; photosystem II PsbK protein (A)
+METIYLLAKLPEAYQIFDPLVDVLPVIPLFFLALAFVWQAAVGFK

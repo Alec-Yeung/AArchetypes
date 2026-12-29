@@ -1,0 +1,5 @@
+>xla:444723 K01830 prostaglandin-H2 D-isomerase [EC:5.3.99.2] | (RefSeq) ptgds.S, c8c, c8g.2, cerebrin-28, cpl-1, cpl1, l-pgds, lipocalin, lpgds, pds, pgd2, pgds, pgds2, ptgds-a, ptgds-b, ptgds.L, XlCpl1; prostaglandin D2 synthase S homeolog precursor (A)
+MMRILLALSLGVACCSLWVGAEVPLQPDFQNEKVLGKWYGIGLASNSNWFKDRKSHMKMC
+TTIITPTTDGNMDVTATYPKMDRCETKSMTYFKTEQPGRFRAKSPRYGSEHDMRVVETNY
+DEYILMYTVKTKGSETNQIVSLFGRDKDVRPELLDKFQSFAKTQGLTDDNILLLPHTDQC
+MTEA

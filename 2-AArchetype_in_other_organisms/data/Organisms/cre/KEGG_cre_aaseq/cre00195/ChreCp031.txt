@@ -1,0 +1,2 @@
+>cre:ChreCp031 K02718 photosystem II PsbT protein | (RefSeq) psbT; photosystem II protein T (A)
+MEALVYTFLLVGTLGIIFFSIFFRDPPRMIK

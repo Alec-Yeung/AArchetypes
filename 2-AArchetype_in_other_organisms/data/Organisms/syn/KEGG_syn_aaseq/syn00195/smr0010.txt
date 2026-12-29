@@ -1,0 +1,2 @@
+>syn:smr0010 K02640 cytochrome b6-f complex subunit 5 | (GenBank) petG; PetG subunit of the cytochrome b6f complex (A)
+MIEPLLLGIVLGLIPVTLAGLFVAAYLQYKRGNQFNLD

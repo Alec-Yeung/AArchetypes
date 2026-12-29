@@ -1,0 +1,3 @@
+>syn:ssl2598 K02709 photosystem II PsbH protein | (GenBank) psbH; photosystem II PsbH protein (A)
+MAQRTRLGDILRPLNSEYGKVVPGWGTTPVMGVFMALFLVFLLIILQIYNSSLILEGFSV
+DWAG

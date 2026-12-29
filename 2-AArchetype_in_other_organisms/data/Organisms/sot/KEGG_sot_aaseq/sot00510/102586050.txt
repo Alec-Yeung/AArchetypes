@@ -1,0 +1,3 @@
+>sot:102586050 K09658 dolichol phosphate-mannose biosynthesis regulatory protein | (RefSeq) dolichol phosphate-mannose biosynthesis regulatory protein-like (A)
+MELADRAVGLILTLTSLSIFTYYTFWVIILPLVDSDHFVHKYFLPQEYAILIPVYAAVAL
+IFLLCVFIGYVMLKSKKKKA

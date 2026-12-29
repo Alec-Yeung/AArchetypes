@@ -1,0 +1,2 @@
+>carb:4421785 K02697 photosystem I subunit IX | psaJ, CoarCp041; (RefSeq) photosystem I subunit IX (A)
+MRDFKTYLSVAPVLSTLWFGALAGLLIEINRFFPDALTFPFFSF

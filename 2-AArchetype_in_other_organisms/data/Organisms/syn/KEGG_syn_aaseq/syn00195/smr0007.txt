@@ -1,0 +1,2 @@
+>syn:smr0007 K02713 photosystem II PsbL protein | (GenBank) psbL; photosystem II PsbL protein (A)
+MDRNSNPNRQPVELNRTSLYLGLLLVAVLGILFSSYFFN

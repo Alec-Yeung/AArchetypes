@@ -1,0 +1,2 @@
+>syn:sml0001 K02710 photosystem II PsbI protein | (GenBank) psbI; photosystem II PsbI protein (A)
+MLTLKIAVYIVVGLFISLFIFGFLSSDPTRNPGRKDFE

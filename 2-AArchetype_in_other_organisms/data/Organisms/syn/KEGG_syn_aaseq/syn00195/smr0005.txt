@@ -1,0 +1,2 @@
+>syn:smr0005 K02700 photosystem I subunit XII | (GenBank) psaM; photosystem I PsaM subunit (A)
+MALSDTQILAALVVALLPAFLAFRLSTELYK

@@ -1,0 +1,2 @@
+>syn:sml0003 K02714 photosystem II PsbM protein | (GenBank) psbM; photosystem II PsbM protein (A)
+MQVNNLGFIASILFVLVPTVFLLILFIQTGKQSES

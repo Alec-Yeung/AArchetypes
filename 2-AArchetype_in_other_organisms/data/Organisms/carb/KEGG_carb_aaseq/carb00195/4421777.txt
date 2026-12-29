@@ -1,0 +1,2 @@
+>carb:4421777 K02711 photosystem II PsbJ protein | psbJ, CoarCp035; (RefSeq) photosystem II protein J (A)
+MADTTGRIPLWIVGTVTGILVIGLIGVFFYGSYSGLGSSL

@@ -1,0 +1,2 @@
+>carb:140008254 K00730 dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit 4 | (RefSeq) dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit 4A (A)
+MIDDQDLGFFANFLGIFIFVLVIAYHYVMADPKYEGN

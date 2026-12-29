@@ -1,0 +1,4 @@
+>bba:Bd0122 K00760 hypoxanthine phosphoribosyltransferase [EC:2.4.2.8] | (GenBank) hprT; InterPro: Phosphoribosyl transferase, Hypoxanthine-guanine phosphoribosyltransferase, YacA-like protein; hypothetical protein (A)
+MAQLKDQMVSFLTSDEIKELVENLASQIEADYEGKEIVFICPLRGSIHFTADLMRKVDLP
+QQVDFVHVQAVERGGAIKIVKDISVNIAGKHVIVVEEIIDTGRTLSFLRSRLFASAPASL
+KIVTLLDKPARRELPIKADYIGKTIEDRYVVGYGMDSEELGRNYPDIYALKN

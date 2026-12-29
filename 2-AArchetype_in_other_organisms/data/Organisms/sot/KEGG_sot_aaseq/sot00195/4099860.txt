@@ -1,0 +1,2 @@
+>sot:4099860 K03689 cytochrome b6-f complex subunit 8 | (RefSeq) petN, ycf6, SotuCp014; cytochrome b6/f complex subunit N (A)
+MDIVSLAWAALMVVFTFSLSLVVWGRSGL

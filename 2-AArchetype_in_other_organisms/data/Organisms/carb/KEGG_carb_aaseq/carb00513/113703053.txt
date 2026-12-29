@@ -1,0 +1,3 @@
+>carb:113703053 K12668 dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit DAD1/OST2 | (RefSeq) dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit DAD1 (A)
+MARSSTAKDAQALIQSLRSAYAATPTNLKIIDLYIIFAVSTALIQVVYMALVGSFPFNSF
+LSGVLSCVGTAVLAVCLRIQVNKENKEFKDLPPERAFADFVLCNLVLHLVIMNFLG

@@ -1,0 +1,4 @@
+>bba:Bd0623 K00954 pantetheine-phosphate adenylyltransferase [EC:2.7.7.3] | (GenBank) ppaT; InterPro: Cytidylyltransferase, Phosphopantetheine adenylyltransferase (Pantetheine-phosphate adenylyltransferase) (PPAT) (Dephospho-CoApyrophosphorylase); hypothetical protein (A)
+MSKIAVYPGSFDPITMGHVDIINRISPLYDEVIVLVAQSSQKQSMFSVEERKTLIEKALS
+HLKNVKVDIFGGLTVEYMKKAKAQVIVRGLRAVSDFEYEMTMANMNRKLAPDFETLLVFA
+SPEFYYISSRGVKEVAINGGALKGLVPDVVVEAMENKIRK

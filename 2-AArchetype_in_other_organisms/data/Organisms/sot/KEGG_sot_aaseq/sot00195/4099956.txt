@@ -1,0 +1,2 @@
+>sot:4099956 K02714 photosystem II PsbM protein | (RefSeq) psbM, SotuCp015; photosystem II protein M (A)
+MEVNILAFIATALFILVPTAFLLIIYVKTVSQND

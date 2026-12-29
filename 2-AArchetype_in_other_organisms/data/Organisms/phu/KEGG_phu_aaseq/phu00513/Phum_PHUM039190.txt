@@ -1,0 +1,4 @@
+>phu:Phum_PHUM039190 K28202 dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit KCP2 | (RefSeq) Keratinocytes-associated protein, putative (A)
+MFYFSVGNETSIILSSMLAIVLFCGMQIYRHWLAATALQTIFGGYLSSILFVLILTTKLF
+PEVSFCLAVSLFAASMIHRVCITTCVLFSIPALYYMNKLSQKVHTTPVVATTHGKRKNRI
+IYRII

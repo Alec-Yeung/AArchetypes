@@ -1,0 +1,3 @@
+>smm:Smp_079710 K03946 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 2 | (RefSeq) hypothetical protein (A)
+MAKFGAKVRELRFLVAHTAPSSAGIRDFISRHYLSLKSANPHVKFMIRESEGITPKVFAR
+YEMGKEDYISVANNTADDIISRLKTLDRV

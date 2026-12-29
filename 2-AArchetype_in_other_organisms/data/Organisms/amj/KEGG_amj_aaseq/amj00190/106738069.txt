@@ -1,0 +1,3 @@
+>amj:106738069 K03956 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 11 | (RefSeq) NDUFA11; NADH:ubiquinone oxidoreductase subunit A11 (A)
+MATVGAVFGLTTCFSAQIREKPEDPLNYFIGGCTSGMVFGVRTHSFTTGAGACAGLGILA
+AVIKMSKNEGWKFAPPPGL

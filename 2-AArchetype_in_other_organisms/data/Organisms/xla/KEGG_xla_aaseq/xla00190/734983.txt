@@ -1,0 +1,3 @@
+>xla:734983 K02270 cytochrome c oxidase subunit 7a | (RefSeq) cox7a2l.L, cox7a2l, cox7ar, cox7rp, eb1, sig81; cytochrome c oxidase subunit VIIa polypeptide 2 like L homeolog (A)
+MYYKFSGLTQKLVGAVPTEAYNPQGLRPTFTEAPVTIFATPTKLATESAATSYLGDNRVP
+DLQKLFQKSDGLPVHLKRGLPDRLLYRTTMALTLGGTIYCLIALYMAAQPKNKK

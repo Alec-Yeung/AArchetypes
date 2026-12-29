@@ -1,0 +1,3 @@
+>dre:100000992 K03967 NADH dehydrogenase (ubiquinone) 1 subunit C1 | (RefSeq) ndufc1; NADH dehydrogenase [ubiquinone] 1 subunit C1, mitochondrial (A)
+MPLGRLLLRTSTVNKIVSRNAYRATKPDVSKPNMLRVGLAFGSTVFLWALLFKQHSNDVQ
+EYKRRNGLE

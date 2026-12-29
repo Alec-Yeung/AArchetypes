@@ -1,0 +1,3 @@
+>sot:4099873 K02709 photosystem II PsbH protein | (RefSeq) psbH, SotuCp051; photosystem II reaction center protein H (A)
+MATQTVENSSRSGPRRTAVGDLLKPLNSEYGKVAPGWGTTPLMGVAMALFAVFLSIILEI
+YNSSVLLDGISMN

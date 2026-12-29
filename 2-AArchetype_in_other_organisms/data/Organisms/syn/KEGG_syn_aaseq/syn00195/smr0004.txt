@@ -1,0 +1,2 @@
+>syn:smr0004 K02696 photosystem I subunit VIII | (GenBank) psaI; photosystem I subunit VIII (A)
+MDGSYAASYLPWILIPMVGWLFPAVTMGLLFIHIESEGEG

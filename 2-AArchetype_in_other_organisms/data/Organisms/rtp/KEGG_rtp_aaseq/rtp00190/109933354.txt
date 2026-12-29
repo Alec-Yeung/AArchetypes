@@ -1,0 +1,3 @@
+>rtp:109933354 K02129 F-type H+-transporting ATPase subunit e | (RefSeq) atp5meb; ATP synthase membrane subunit eb (A)
+MVPPVQVSPVIKMARYSALLVGIFYGKKRYDYLKPIAEEERRIETEEKKKREELERIAKQ
+LAEANEDTILK

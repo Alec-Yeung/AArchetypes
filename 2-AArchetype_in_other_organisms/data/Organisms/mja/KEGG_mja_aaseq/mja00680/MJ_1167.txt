@@ -1,0 +1,3 @@
+>mja:MJ_1167 K11260 4Fe-4S ferredoxin | (GenBank) formylmethanofuran dehydrogenase, subunit G (tungsten) (fwdG) (A)
+MKAYELVVYPERCHGCGNCVVSCPVNAKHPETWGGKGPYSDDVVIRVENGVVTVVNQDLC
+GGCGACIEACPVNAIELVFKRK

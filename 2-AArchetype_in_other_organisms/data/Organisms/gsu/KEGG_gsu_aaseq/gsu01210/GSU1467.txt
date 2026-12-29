@@ -1,0 +1,3 @@
+>gsu:GSU1467 K00176 2-oxoglutarate ferredoxin oxidoreductase subunit delta [EC:1.2.7.3] | (GenBank) korD; 2-oxoglutarate:ferredoxin oxidoreductase, ferredoxin subunit (A)
+MEKQLPTIEIIEKYCKGCHICVEFCPTKVLEMKGFVVAVKNLEACIKCMQCELRCPDFAI
+KVTP

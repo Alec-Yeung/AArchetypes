@@ -1,0 +1,3 @@
+>dre:554125 K03946 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 2 | (RefSeq) ndufa2; NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 2 (A)
+MAAAAVVRGIGSNLSKNLREIRLHLCQISAASQGTRDFIEQHYVTLKKANPQFPILIREC
+SGVQPVLWARYGFGKEHSVSLDNMSAEQVAKALETVVNAKP

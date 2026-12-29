@@ -1,0 +1,3 @@
+>hmg:100212083 K02267 cytochrome c oxidase subunit 6b | (RefSeq) cytochrome c oxidase subunit 12, mitochondrial (A)
+MSATENFEIPKIKFDARFPNTNQTKNCYQNFLDYHRCIKAKGEDFEPCQAFSKIYHGLCP
+NAWIEKWEDQLANNSFPGKI

@@ -1,0 +1,2 @@
+>carb:4421755 K02718 photosystem II PsbT protein | psbT, CoarCp049; (RefSeq) photosystem II protein T (A)
+MEALVYTFLLVSTLGIIFFAIFFREPPKVPTKKIK

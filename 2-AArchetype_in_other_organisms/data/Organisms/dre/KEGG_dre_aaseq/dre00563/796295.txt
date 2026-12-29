@@ -1,0 +1,3 @@
+>dre:796295 K09658 dolichol phosphate-mannose biosynthesis regulatory protein | (RefSeq) dpm2; dolichol phosphate-mannose biosynthesis regulatory protein (A)
+MATGADQAVGFGLVGFSLLLFTYYSIWVVVLPFVDSDHVIHSYFLPREYSVILPGIAALI
+LLLFVGTFIGIVTWKNRKPKKVD

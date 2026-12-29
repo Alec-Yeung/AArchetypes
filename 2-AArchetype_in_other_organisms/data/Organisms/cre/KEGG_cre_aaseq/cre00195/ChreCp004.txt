@@ -1,0 +1,2 @@
+>cre:ChreCp004 K02712 photosystem II PsbK protein | (RefSeq) psbK; photosystem II protein K (A)
+MTTLALVLAKLPEAYAPFAPIVDVLPVIPVFFILLAFVWQAAVSFR

@@ -1,0 +1,4 @@
+>tma:TM0041 K00950 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase [EC:2.7.6.3] | (GenBank) 2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase (A)
+MNKRNIKVEKVSSVIETEPYGYEDQPRFLNAVCIAQTPLSPHELLNTLLQIERNMGRVRT
+IRWGPRIIDLDIVFYEDLVLSEEDLIIPHPDAHNRTFVLEPLCEIAPDLIHPVMGKTVRE
+LLEDLRRRR

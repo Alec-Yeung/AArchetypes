@@ -1,0 +1,2 @@
+>carb:4421782 K02640 cytochrome b6-f complex subunit 5 | petG, CoarCp040; (RefSeq) cytochrome b6/f complex subunit V (A)
+MIEVFLFGIVLGLIPITLAGLFVTAYLQYRRGDQLDL

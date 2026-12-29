@@ -1,0 +1,2 @@
+>syn:smr0003 K02643 cytochrome b6-f complex subunit 7 | (GenBank) petM; cytochrome b6-f complex subunit; PetM (A)
+MTAESMLANGAFIMIGLTLLGLAWGFVIIKLQGSEE

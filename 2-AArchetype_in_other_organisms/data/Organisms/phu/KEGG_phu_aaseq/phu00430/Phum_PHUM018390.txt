@@ -1,0 +1,3 @@
+>phu:Phum_PHUM018390 K00681 gamma-glutamyltranspeptidase / glutathione hydrolase [EC:2.3.2.2 3.4.19.13] | (RefSeq) gamma glutamyl transpeptidase, putative (A)
+MMEKEHVNEQEEGSLKTIILNFFGFTIIITIALIVHLYYGNHRLTPHGSVASDDFECSKI
+GLDLLKVGGNSIDAAIATVFCLGVVNFHITGLGGYVF

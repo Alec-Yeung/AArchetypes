@@ -1,0 +1,3 @@
+>pss:102458006 K02129 F-type H+-transporting ATPase subunit e | (RefSeq) ATP5ME; ATP synthase F(0) complex subunit e, mitochondrial (A)
+MVPPVQVSPLIKFARYSALLVGMLYGKTRYDYLKPIAAEERKRENEEKKKREELERIAKE
+LAEASEDSILK

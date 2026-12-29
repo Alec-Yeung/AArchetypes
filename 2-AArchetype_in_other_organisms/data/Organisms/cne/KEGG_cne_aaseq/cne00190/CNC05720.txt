@@ -1,0 +1,2 @@
+>cne:CNC05720 K02142 F-type H+-transporting ATPase subunit j | (RefSeq) expressed protein (A)
+MFGLRAWPTPVVKPLWPFMISAVITTAGIWAVQEKAVSTPDALKDPKNPFAASKAKQNAH

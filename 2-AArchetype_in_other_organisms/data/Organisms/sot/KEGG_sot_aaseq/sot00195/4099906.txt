@@ -1,0 +1,3 @@
+>sot:4099906 K02691 photosystem I iron-sulfur center [EC:1.97.1.12] | (RefSeq) psaC, SotuCp076; photosystem I iron-sulfur center (A)
+MSHSVKIYDTCIGCTQCVRACPTDVLEMIPWDGCKAKQIASAPRTEDCVGCKRCESACPT
+DFLSVRVYLWHETTRSMGLAY

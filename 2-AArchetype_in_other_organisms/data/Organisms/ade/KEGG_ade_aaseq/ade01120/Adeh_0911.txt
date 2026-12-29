@@ -1,0 +1,4 @@
+>ade:Adeh_0911 K15876 cytochrome c nitrite reductase small subunit | (GenBank) respiratory nitrite reductase specific menaquinol--cytochrome-c reductase (NrfH) precursor (A)
+MRKGSSLLSLPVVLLAAAAGAAVGVGGYAFAYAKGTSYLGNDPATCSNCHVMSGHYAGWQ
+ASAHHAVATCNDCHTPAATVSKYAVKAENGWHHSMAFTVGGFPDVIRARAESTAVIEGQC
+RHCHAQIVDAMTGGRDGVSCIRCHASVGHLR

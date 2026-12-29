@@ -1,0 +1,2 @@
+>sot:4099871 K02718 photosystem II PsbT protein | (RefSeq) psbT, SotuCp049; photosystem II protein T (A)
+MEALVYTFLLVSTLGIIFFAIFFREPPKVPTKKN

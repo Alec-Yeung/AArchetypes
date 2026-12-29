@@ -1,0 +1,4 @@
+>nve:5501907 K10157 galactosylgalactosylxylosylprotein 3-beta-glucuronosyltransferase 2 [EC:2.4.1.135] | (RefSeq) galactosylgalactosylxylosylprotein 3-beta-glucuronosyltransferase 3 (A)
+MRSISRVGVWPVAFTGAARWSGPICKHGHVIGFHNNWKPWRSFPLDMAGFAINIRVLLVD
+FPSAKFEKTVRPGLMETSFLEQITTREKLEPKAEGCMKVYVWHTRTETPVININGERQLI
+KRGRPSNPEIET

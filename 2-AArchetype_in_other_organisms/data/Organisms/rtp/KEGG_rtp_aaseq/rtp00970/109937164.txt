@@ -1,0 +1,3 @@
+>rtp:109937164 K02435 aspartyl-tRNA(Asn)/glutamyl-tRNA(Gln) amidotransferase subunit C [EC:6.3.5.6 6.3.5.7] | (RefSeq) gatc; glutamyl-tRNA(Gln) amidotransferase subunit C, mitochondrial (A)
+MEMIDHLERLALVDFRNQEGIERLADAIQFANQLHAVDTEGVEPMDSVLEDRPLYLRADK
+VTEGYCAEAILSNVKQVVEGYLVAPPGNIPLPKKEERDSFIQHSNW

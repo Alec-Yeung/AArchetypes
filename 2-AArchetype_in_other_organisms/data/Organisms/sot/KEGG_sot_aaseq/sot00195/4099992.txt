@@ -1,0 +1,2 @@
+>sot:4099992 K02713 photosystem II PsbL protein | (RefSeq) psbL, SotuCp036; PSII reaction center subunit XII (A)
+MTQSNPNEQNVELNRTSLYWGLLLIFVLAVLFSNYFFN

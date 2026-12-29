@@ -1,0 +1,3 @@
+>xla:447091 K00417 ubiquinol-cytochrome c reductase subunit 7 | (RefSeq) uqcrb.S, qcr7, qp-c, qpc, uqbc, uqbp, uqcrb, uqpc; ubiquinol-cytochrome c reductase binding protein S homeolog (A)
+MAARAPVAASGRLLDGLRKWYYNIAGFNKLGLMRDDTIYEDDDVKEAIRRLPPRVYDDRL
+FRIKRALDVSLRQQHLPKQQWTKYEEDVRYLEPYLKEVIRERKEKEEWQKK

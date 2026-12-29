@@ -1,0 +1,3 @@
+>dre:559659 K02129 F-type H+-transporting ATPase subunit e | (RefSeq) atp5mea; ATP synthase membrane subunit ea (A)
+MVPPVQVSPLIKTARWSALLIGLIYGKQRYDYLKPIAAEERRIEEEEKKLREEQERIYKQ
+LSEANSDTILK

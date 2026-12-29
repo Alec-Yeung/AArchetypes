@@ -1,0 +1,3 @@
+>hmg:105843841 K03861 phosphatidylinositol N-acetylglucosaminyltransferase subunit P | (RefSeq) phosphatidylinositol N-acetylglucosaminyltransferase subunit P isoform X1 (A)
+MNDFDVPVLQHAPWPTPSRAIYGFVLYVLTYVIFGFYIIWALLPDSCLNYIGLTYLPSRH
+WVITFPFLCCTLVAIVYVGYNVNYWSNLPKFDDELEENST

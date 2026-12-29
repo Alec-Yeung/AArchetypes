@@ -1,3 +1,0 @@
->ptr:465727 K02271 cytochrome c oxidase subunit 7b | (RefSeq) COX7B; cytochrome c oxidase subunit 7B, mitochondrial (A)
-MFPLVKNALNRLQVRSIQQTMARQSHQKRTPDFHDKYGNAVLASGATFCIVTWTYVATQV
-GIEWNLSPVGRVTPKEWRNQ

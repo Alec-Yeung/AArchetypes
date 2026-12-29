@@ -1,0 +1,3 @@
+>xla:734435 K23885 cysteine transaminase [EC:2.6.1.3] | (RefSeq) cisd1.L, cisd1, cisd1-a, cisd1-b, cisd1.S, cisd1b, mitoneet, zcd1; CDGSH iron sulfur domain 1 L homeolog (A)
+MSTGVREWATTASVVVAAAAVGYIAYKSLCCKEKCCKAKVNLEVQKDNPKVVHAFDMEDL
+GDKAVYCRCWRSKKFPYCDGAHTKHNEETGDNVGPLIIKKKES

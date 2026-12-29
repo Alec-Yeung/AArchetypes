@@ -1,0 +1,3 @@
+>bba:Bd2011 K02078 acyl carrier protein | (GenBank) acp; InterPro: Phosphopantetheine attachment site; hypothetical protein (A)
+MAIHPKVKDIIVEQLGVDPDKVKAEASFIDDLGADSLDIVELVMAMEEEFDLEIPDEDAE
+KLKTVQDVASYLEKKGKA

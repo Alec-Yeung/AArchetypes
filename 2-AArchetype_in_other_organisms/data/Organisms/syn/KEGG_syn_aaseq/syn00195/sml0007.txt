@@ -1,0 +1,2 @@
+>syn:sml0007 K02723 photosystem II PsbY protein | (GenBank) ycf32; ycf32 gene product (A)
+MDWRVIVVVSPLLIAATWAAINIGAAAIRQLQDVLGREA

@@ -1,0 +1,3 @@
+>carb:113709204 K01724 4a-hydroxytetrahydrobiopterin dehydratase [EC:4.2.1.96] | (RefSeq) pterin-4-alpha-carbinolamine dehydratase 2, mitochondrial-like isoform X3 (A)
+MRPMTVEAAHSLIPQVQGWNLVTEDGMMKLQRTWKVKTFMKGMEFFKLVADVAEAEGHHP
+DLHLVAWNNVKIEIWTHAVGGLTENDFILAAKINRLDLHQLLSRKVGE

@@ -1,0 +1,3 @@
+>gga:420976 K03939 NADH dehydrogenase (ubiquinone) Fe-S protein 6 | (RefSeq) NDUFS6; NADH dehydrogenase [ubiquinone] iron-sulfur protein 6, mitochondrial isoform X2 (A)
+MAAPCATFRCLLGPWGRLALLRQAAAGSLRFYGVRAAATGELVTHTGQVYDEKDYRRVRF
+VGRQKEVNKNFAIDLIAEQPVSEVESRIISCDGGGGALGHPKVYINL

@@ -1,0 +1,4 @@
+>dre:445500 K00237 succinate dehydrogenase (ubiquinone) membrane anchor subunit | (RefSeq) sdhdb; succinate dehydrogenase [ubiquinone] cytochrome b small subunit B, mitochondrial (A)
+MAALVRISSLCHRGVSPLLFRPSSLIRPLAVQQKDHDCSYLISARIHATPSNYAGSGSKA
+ATMHWTGERILSIALLSLAPVAYFCPSPAVDYSLAAALTLHGHWGLGQVVTDYVHGDAKI
+KMANAGLFVLSTVTFAGLCYFNYHDVGICKAVALLWSK

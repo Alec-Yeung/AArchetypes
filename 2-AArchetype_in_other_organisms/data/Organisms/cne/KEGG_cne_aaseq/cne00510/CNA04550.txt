@@ -1,0 +1,4 @@
+>cne:CNA04550 K12668 dolichyl-diphosphooligosaccharide---protein glycosyltransferase subunit DAD1/OST2 | (RefSeq) defender against cell death 1 (dad-1), putative (A)
+MASKSPQPTVNSKNLQSSFDTLIDNYTSTTPARVKLIDAFLLFILLSGILQFAYRVLITV
+YPFHAFAGGFGSTVGQFVLLAGLRAQVAPGRDGEFKEVSQERAFADFCAASVVLHLFAFN
+FLG

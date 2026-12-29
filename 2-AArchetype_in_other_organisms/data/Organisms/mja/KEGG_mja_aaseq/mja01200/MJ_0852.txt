@@ -1,0 +1,3 @@
+>mja:MJ_0852 K00582 tetrahydromethanopterin S-methyltransferase subunit F [EC:7.2.1.4] | (GenBank) N5-methyl-tetrahydromethanopterin:coenzyme M methyltransferase, subunit F (mtrF) (A)
+MGVEVSNKPNVSSIQSYVEDLEYKVGLITRNRGLESGTESAGTKGLIIGVVSAIVLMGIP
+LALYFLMK

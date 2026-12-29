@@ -1,0 +1,4 @@
+>phu:Phum_PHUM351010 K03861 phosphatidylinositol N-acetylglucosaminyltransferase subunit P | (RefSeq) Phosphatidylinositol N-acetylglucosaminyltransferase subunit P, putative (A)
+MSEHTPAPTPSRGVYGFALYVLCVFSFSLYLIWATIPDNVLHSFGITYYPQKYWALALPV
+YFMMGLAIFAFFIYPSINLLLTPSLHNLNTVSDSFTTYLCSENKCNMLDHSGKGEINIYS
+IPPASDIPISQICQILYFDYSQ

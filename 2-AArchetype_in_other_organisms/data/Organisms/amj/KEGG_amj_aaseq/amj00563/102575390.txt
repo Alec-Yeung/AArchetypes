@@ -1,0 +1,3 @@
+>amj:102575390 K09658 dolichol phosphate-mannose biosynthesis regulatory protein | (RefSeq) DPM2; dolichyl-phosphate mannosyltransferase subunit 2, regulatory (A)
+MATATDRLVGFGLVAFSLALFTYYTIWIVALPFIDSNHGIHKYFLPREYSVTIPVVAGLL
+LLLFIGTFIVIVMWKNKKPAKKLN

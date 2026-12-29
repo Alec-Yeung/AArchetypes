@@ -1,0 +1,2 @@
+>cne:CNG02210 K02269 cytochrome c oxidase subunit 7 | (RefSeq) cytochrome-c oxidase, putative (A)
+MPVAPVVGKLRKRLITDLTASIGIGLAGAYTFWYTVHLPMVKRRDDYYLRLEQAKSS

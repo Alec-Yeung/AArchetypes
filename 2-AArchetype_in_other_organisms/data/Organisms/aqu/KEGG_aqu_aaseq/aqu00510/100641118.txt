@@ -1,0 +1,3 @@
+>aqu:100641118 K09659 dolichol-phosphate mannosyltransferase subunit 3 | (RefSeq) dolichol-phosphate mannosyltransferase subunit 3-like (A)
+MVVCTKLVQWLAIAAFFMELWYGLVVGWFPINISPQLYQVLLPMPLYAIMLLGCYSLIAV
+GYQLMTFSDCPEAADEIKQEIQMAKRDLASKGFKF

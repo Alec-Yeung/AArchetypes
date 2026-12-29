@@ -1,0 +1,3 @@
+>aqu:105316176 K19177 dehydrodolichyl diphosphate syntase complex subunit NUS1 [EC:2.5.1.87] | (RefSeq) dehydrodolichyl diphosphate synthase complex subunit Nus1-like (A)
+LWLLVLSSDDGHNSIVNVAKSLCEEAQASSIKPHVDIPIISSKISISNFLPDPDLAIVCG
+STKSLLGYPPWTSPLTEIMWLSSHYKCSYFEFHSVLYQYAQSQQRYGK

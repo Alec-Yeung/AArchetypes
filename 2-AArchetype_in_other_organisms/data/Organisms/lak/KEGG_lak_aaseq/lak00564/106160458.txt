@@ -1,0 +1,3 @@
+>lak:106160458 K00551 phosphatidylethanolamine/phosphatidyl-N-methylethanolamine N-methyltransferase [EC:2.1.1.17 2.1.1.71] | (RefSeq) phosphatidylethanolamine N-methyltransferase-like (A)
+MLVLTSFFTLGVTGTFLGDYFGILLDEKVTSFPFNIMDNPMYWGSTMNFFGVALIQASHA
+GLLLTLWVAVSYKIVIMFEGPFTEAIYSKKTKVKSNNHTD

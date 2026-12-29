@@ -1,0 +1,3 @@
+>syn:ssr3383 K02094 phycobilisome core linker protein | (GenBank) apcC; phycobilisome LC linker polypeptide (A)
+MRMFRITACVPSQTRIRTQRELQNTYFTKLVPYDNWFREQQRIMKMGGKIVKVELATGRP
+GTNAGLA

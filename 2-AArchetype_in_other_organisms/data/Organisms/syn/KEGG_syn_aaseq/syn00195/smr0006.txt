@@ -1,0 +1,2 @@
+>syn:smr0006 K02708 photosystem II cytochrome b559 subunit beta | (GenBank) psbF; cytochrome b559 b subunit (A)
+MATQNPNQPVTYPIFTVRWLAVHTLAVPSVFFVGAIAAMQFIQR

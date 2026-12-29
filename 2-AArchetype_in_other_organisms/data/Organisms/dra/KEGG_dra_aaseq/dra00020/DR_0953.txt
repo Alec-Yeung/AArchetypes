@@ -1,0 +1,4 @@
+>dra:DR_0953 K00242 succinate dehydrogenase membrane anchor subunit | (GenBank) succinate dehydrogenase, hydrophobic subunit SdhD, putative (A)
+MIKARTLSDARQQSHSNAELNWWIFMRISGLILVFLVLGHIYMTFIQVSEADATYVAVVN
+KLSNPAWKFYDWLILALALLHGANGARYSIEDYVRTRPDRAWIKGTFYTVIALLFAFGTV
+GLFSL

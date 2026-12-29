@@ -1,0 +1,3 @@
+>phu:Phum_PHUM456140 K03959 NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3 | (RefSeq) NADH-Ubiquinone oxidoreductase B12 subunit (A)
+MGGHHHEQKLPPVPDWRIYKVDDVPQLVAVRKALAEFLNNPKQPKSFTYPLFRGFKYGLI
+AAVITTFAEKAFYNYYYGDDGHSHH

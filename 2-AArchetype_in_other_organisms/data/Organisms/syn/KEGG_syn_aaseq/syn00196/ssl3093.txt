@@ -1,0 +1,3 @@
+>syn:ssl3093 K02287 phycocyanin-associated, rod | (GenBank) cpcD; phycocyanin associated linker protein (A)
+MLGQSSLVGYSNTQAANRVFVYEVSGLRQTDANENSAHDIRRSGSVFIKVPYARMNDEMR
+RISRLGGTIVNIRPYQADSNEQN

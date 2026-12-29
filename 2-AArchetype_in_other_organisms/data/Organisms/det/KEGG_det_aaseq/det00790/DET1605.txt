@@ -1,0 +1,4 @@
+>det:DET1605 K01737 6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase [EC:4.2.3.12 4.1.2.50] | (GenBank) 6-pyruvoyl tetrahydrobiopterin synthase, putative (A)
+MYYLSVKKHFEAAHFLRGYKGKCENLHGHRYEVALKVRANELDECGMGADFKVLKTSLGE
+VLQSYDHTCLNDLTPFDNQNPSAENISRDIYDKLKPVISRMGVELRGVEVWESPDSSVLY
+QPD

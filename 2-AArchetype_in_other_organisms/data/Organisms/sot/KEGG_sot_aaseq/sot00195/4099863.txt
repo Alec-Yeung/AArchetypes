@@ -1,0 +1,2 @@
+>sot:4099863 K02640 cytochrome b6-f complex subunit 5 | (RefSeq) petG, SotuCp040; cytochrome B6-F complex subunit 5 (A)
+MIEVFLFGIVLGLIPITLAGLFVTAYLQYRRGDQLDL

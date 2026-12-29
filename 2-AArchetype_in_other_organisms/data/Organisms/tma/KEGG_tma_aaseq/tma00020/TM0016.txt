@@ -1,0 +1,3 @@
+>tma:TM0016 K00171 pyruvate ferredoxin oxidoreductase delta subunit [EC:1.2.7.1] | (GenBank) pyruvate ferredoxin oxidoreductase, delta subunit (A)
+MRMSLKSWKEIPIGGVIDKPGTAREYKTGAWRVMRPILHKEKCIDCMFCWLYCPDQAIIQ
+EGGIMKGFNYDYCKGCGLCANVCPKQAIEMRPETEFLSEEG

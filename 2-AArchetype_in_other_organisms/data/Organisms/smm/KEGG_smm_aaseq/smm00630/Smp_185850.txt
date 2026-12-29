@@ -1,0 +1,3 @@
+>smm:Smp_185850 K05606 methylmalonyl-CoA/ethylmalonyl-CoA epimerase [EC:5.1.99.1] | (RefSeq) hypothetical protein (A)
+MFVRLGNANIELIQPLGDNSPISKFIESNKNGGLHHLCVEVSIYILLISGFYLPYTGFKV
+IACIQFN

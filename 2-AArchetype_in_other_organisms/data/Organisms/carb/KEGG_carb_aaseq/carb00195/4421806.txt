@@ -1,0 +1,3 @@
+>carb:4421806 K02712 photosystem II PsbK protein | psbK, CoarCp004; (RefSeq) photosystem II protein K (A)
+MLNIFSLIWICLNSALYSSGFFFGKLPEAYAFLNPIIDFMPVIPVFFFLLAFVWQAAVSF
+R

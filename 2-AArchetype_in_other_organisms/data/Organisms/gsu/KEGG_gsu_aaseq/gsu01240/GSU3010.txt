@@ -1,0 +1,4 @@
+>gsu:GSU3010 K02231 adenosylcobinamide kinase / adenosylcobinamide-phosphate guanylyltransferase [EC:2.7.1.156 2.7.7.62] | (GenBank) cobU; adenosylcobinamide kinase and adenosylcobinamide phosphate guanylyltransferase (A)
+MAQIIFLTGGARSGKSRLAEELATRRGTPLGYLATGSAGDGEMAERIARHRERRGDAWTT
+IEEPLALAESLAAHDGRFAAILVDCVTLWLSNLLFSLDDPARVLKEVELLTRTFSSLRTP
+LIIVSNEVGMGIVPENRLARQFRDLAGEANERIAAAADEVYVTFSGLPLRLK

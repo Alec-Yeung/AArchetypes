@@ -1,0 +1,3 @@
+>dre:393810 K13760 retinal cone rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase subunit gamma | (RefSeq) pde6hb; retinal cone rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase subunit gamma (A)
+MNSAPPAGSALATPAATTGPTTPKKGPPKFKQRQTRTFKSKAPKPGQKGFGDDIPGMEGL
+GTDFTVVCPWEAFGDMELSDLAKYGII

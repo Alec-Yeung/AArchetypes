@@ -1,0 +1,3 @@
+>dre:393782 K09659 dolichol-phosphate mannosyltransferase subunit 3 | (RefSeq) dpm3; dolichol-phosphate mannosyltransferase subunit 3 (A)
+MTKLLQWLLAVSLIGIAWGLVTFDLLDLHLLPQYKELAWPMPVYLLVVFGCYSLATVGYR
+VATFNDCEDAAKELQAQIKEAKEDLRKKGLKM

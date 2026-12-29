@@ -1,0 +1,2 @@
+>sot:4099991 K02711 photosystem II PsbJ protein | (RefSeq) psbJ, SotuCp035; photosystem II reaction center subunit X (A)
+MADTTGRIPLWIIGTVAGILVIGLIGIFFYGSYSGLGSSL

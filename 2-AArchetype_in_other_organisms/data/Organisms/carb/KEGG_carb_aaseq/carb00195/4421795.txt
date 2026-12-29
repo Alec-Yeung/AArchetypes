@@ -1,0 +1,2 @@
+>carb:4421795 K03689 cytochrome b6-f complex subunit 8 | petN, CoarCp014; (RefSeq) cytochrome b6/f complex subunit VIII (A)
+MDIVSLAWASLMVVFTFSLSLVVWGRSGL

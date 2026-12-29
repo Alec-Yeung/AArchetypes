@@ -1,0 +1,3 @@
+>aqu:100635745 K03861 phosphatidylinositol N-acetylglucosaminyltransferase subunit P | (RefSeq) phosphatidylinositol N-acetylglucosaminyltransferase subunit P-like (A)
+MAGLIDPSRGIYGFVFYLVTLALFGIYLLWAILPDEWLQYIGLSYLPQKYWAIVVPLYIG
+VSSILLLLLYVCYSMWLTPPFDDLQTITDNYALYKNGETSSQIIKDIPITMVNRQTYKI

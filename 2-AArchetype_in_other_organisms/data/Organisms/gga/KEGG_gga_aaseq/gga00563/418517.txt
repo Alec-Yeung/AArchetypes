@@ -1,0 +1,4 @@
+>gga:418517 K03861 phosphatidylinositol N-acetylglucosaminyltransferase subunit P | (RefSeq) PIGP; phosphatidylinositol N-acetylglucosaminyltransferase subunit P isoform X1 (A)
+MVENSPAPLPERAIYGFALFLGSWFGFMLYLIWAYVPETWLFSLGLTYWPQKYWAVALPA
+YLLVAVGIGYVLLFGINMMSTAPLNSTHTITDNYAKKQQQKKFQEEAIPALRDIPISEVN
+RMFFLPEKGICNSR

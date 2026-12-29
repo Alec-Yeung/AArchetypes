@@ -1,0 +1,3 @@
+>pss:102445066 K03947 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 3 | (RefSeq) NDUFA3; NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 3 (A)
+MAALSKIGAFLKNSWDKEPVLTVSVAIGILALVVPLISPYSKYSGMINRATPYIYPVPVR
+DDGNMPDIPSHPCDKEGPSLEWLKKL

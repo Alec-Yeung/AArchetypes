@@ -1,0 +1,3 @@
+>xla:447278 K02271 cytochrome c oxidase subunit 7b | (RefSeq) cox7b.L, cox7b; cytochrome c oxidase subunit VIIb L homeolog (A)
+MFPLVKSALALTGRGIQRTVSRQAHHKAGPDFHDKYGNIILLSGTVFCASIWTYVITQTG
+IAWNLSPVGRITPKEWKDQ

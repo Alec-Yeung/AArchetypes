@@ -1,0 +1,3 @@
+>cne:CNI02590 K03959 NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3 | (RefSeq) expressed protein (A)
+MPGPLYRDPWAAREAWRKSPIFSNKAMFRSMFPGLGTAIVAFTAYVIYDDFFAAKSSHGH
+AHGKEHPKTLAM

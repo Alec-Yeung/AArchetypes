@@ -1,0 +1,3 @@
+>lgi:LOTGIDRAFT_102443 K00416 ubiquinol-cytochrome c reductase subunit 6 | (RefSeq) hypothetical protein (A)
+LRDKCSQLPGCSSLKEKLEACNERINNTEKTEETCNEELIDFMHCIDVCVSKTIFTLHFA
+ILWTRF

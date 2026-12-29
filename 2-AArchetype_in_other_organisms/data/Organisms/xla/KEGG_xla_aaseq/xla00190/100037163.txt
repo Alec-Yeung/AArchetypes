@@ -1,0 +1,3 @@
+>xla:100037163 K02267 cytochrome c oxidase subunit 6b | (RefSeq) cox6b1.S, cox6b, cox6b1, cox6b1-a, cox6b1-b, cox6b1b, coxg, coxvib1; cytochrome c oxidase subunit VIb polypeptide 1 (ubiquitous) S homeolog (A)
+MADDIRTKIENFKTAPFDARFPNQNQTKHCYTNYLDYHRCMKAKDSKGQDQYPCEWYRRV
+YRSMCPLKWVEKWDEQRENGTFPGKI

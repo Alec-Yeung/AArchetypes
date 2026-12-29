@@ -1,0 +1,3 @@
+>aqu:109584937 K01737 6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase [EC:4.2.3.12 4.1.2.50] | (RefSeq) 6-pyruvoyl tetrahydrobiopterin synthase-like (A)
+MVMNLQELKKAMDVAVAAQLDHKNIDLDVPYFRDQRIVSTTENVTVFIWKEMTKSLGSNK
+HLLYKVVVWETDKNKFTYKGEEEI

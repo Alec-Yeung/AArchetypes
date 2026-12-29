@@ -1,0 +1,3 @@
+>phu:Phum_PHUM240630 K00416 ubiquinol-cytochrome c reductase subunit 6 | (RefSeq) ubiquinol-cytochrome c reductase complex 11 kDa protein, putative (A)
+MEEFFKKISSSLTRIFPVVKADDLDETSDPQVHLRHQCQNGECAKWYDKLEECNERVTSR
+TKTAESCHEEMIDFVNCLDHCVSKDLFSKLK

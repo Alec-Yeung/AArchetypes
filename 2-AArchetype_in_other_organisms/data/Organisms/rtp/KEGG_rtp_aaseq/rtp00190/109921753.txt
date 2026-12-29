@@ -1,0 +1,3 @@
+>rtp:109921753 K02270 cytochrome c oxidase subunit 7a | (RefSeq) cytochrome c oxidase subunit 7A2, mitochondrial (A)
+MKHLLALRSLASRSFSTTVRNQLKNKVPQYQKIFQADNDLPVHLKGGTVDAVLYRITMAI
+TVGGTFFSIYHLFQAALPRKQK

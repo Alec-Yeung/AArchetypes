@@ -1,0 +1,2 @@
+>syn:smr0008 K02711 photosystem II PsbJ protein | (GenBank) psbJ; photosystem II PsbJ protein (A)
+MFAEGRIPLWVVGVVAGIGAIGVLGLFFYGAYAGLGSSM

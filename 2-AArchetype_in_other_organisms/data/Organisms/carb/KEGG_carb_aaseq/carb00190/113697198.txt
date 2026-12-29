@@ -1,0 +1,3 @@
+>carb:113697198 K03945 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 1 | (RefSeq) NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 1 (A)
+MVGWRVLEAFLPLGIIAGMLCVMGNAQYFIHKAAHGRPKHIGNDVWDVAMERRDKKLMEI
+LSSPSTPN

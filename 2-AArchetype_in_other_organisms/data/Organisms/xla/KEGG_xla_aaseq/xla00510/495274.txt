@@ -1,0 +1,3 @@
+>xla:495274 K09658 dolichol phosphate-mannose biosynthesis regulatory protein | (RefSeq) dpm2.L, dpm2, dpm2-a, dpm2-b, dpm2a; dolichyl-phosphate mannosyltransferase polypeptide 2, regulatory subunit L homeolog (A)
+MATGSDRLAGAGLVVLSSIIFAYYTVWVILLPFIDNDHVIHSFFLPREYAVLLPLAVALV
+LLLFIGIFVTFIMWKSRSPKKKSE

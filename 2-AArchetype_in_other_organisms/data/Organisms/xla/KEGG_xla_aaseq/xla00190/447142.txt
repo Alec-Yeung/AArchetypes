@@ -1,0 +1,3 @@
+>xla:447142 K02260 cytochrome c oxidase assembly protein subunit 17 | (RefSeq) cox17.S, cox17, cox17-b, cox17b; COX17 homolog, cytochrome c oxidase assembly protein b (A)
+MSSLAAASCESQSSESQEKKPLKPCCACPETKKARDACIIEKGEENCQHLIEAHKECMRS
+LGFKV

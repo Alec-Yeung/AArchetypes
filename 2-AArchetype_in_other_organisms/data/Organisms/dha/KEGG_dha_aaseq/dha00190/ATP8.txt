@@ -1,0 +1,2 @@
+>dha:ATP8 K02125 F-type H+-transporting ATPase subunit 8 | (RefSeq) ATPase subunit 8 (A)
+MPQLVPFYFTNLLTFGMLAISMLLYLVSTIILPNILRLLVARTTMTKL

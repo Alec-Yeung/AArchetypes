@@ -1,0 +1,3 @@
+>phu:Phum_PHUM294200 K02267 cytochrome c oxidase subunit 6b | (RefSeq) cytochrome c oxidase subunit VIb isoform 1, putative (A)
+MGKSEVQEFSTAPYDPRFPNTNQTRHCYNYFVDYHRCAKNNGDSAEICQSFKKVYRSLCP
+NAWIEKWTTDIDEGTFPTKI

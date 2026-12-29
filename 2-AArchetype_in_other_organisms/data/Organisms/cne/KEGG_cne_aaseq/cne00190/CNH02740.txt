@@ -1,0 +1,3 @@
+>cne:CNH02740 K00419 ubiquinol-cytochrome c reductase subunit 9 | (RefSeq) ubiquinol-cytochrome c reductase complex 7.3 kda protein, putative (A)
+MPGFQDVIYNTFFRRNSVFVATTFIAAFSFSMGFDLATTAFWDSHNRGKQWKDIRHKYIE
+AAGDDE

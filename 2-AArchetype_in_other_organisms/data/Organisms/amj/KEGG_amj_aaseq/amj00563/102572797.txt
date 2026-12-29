@@ -1,0 +1,3 @@
+>amj:102572797 K11001 phosphatidylinositol N-acetylglucosaminyltransferase subunit Y | (RefSeq) PIGY; phosphatidylinositol glycan anchor biosynthesis class Y (A)
+MFLSLPTLTVLVPLLSLVGLFYSATMDENFPQGCTSTSSLCFYSLLLPVTIPVYVFFHLW
+TWMGIKLFRHN

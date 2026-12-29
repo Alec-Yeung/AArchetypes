@@ -1,49 +1,75 @@
 This repository contains most of the data and code used in the study “Cost-saving, trading, and internalization of externality: three economic strategies underlying amino acid archetypes of human metabolic enzymes”, including scripts for data analysis and mathematical modeling. All scripts have been implemented and tested under `R 4.4.2`, `Python 3.12.7`, and `MATLAB R2023b`. Solving the linear programming problems requires `Mosek Optimization Tools Version 10.1.12`.
 
 ## 1-Definition_of_AArchetype
-This section provides code for defining and characterizing AArchetypes of human metabolic enzymes. Relevant datasets are stored in the `data/` directory. Key scripts include:
 
-**1-Calculate_AA_composition.py**: calculates amino acid composition fractions of human metabolic enzymes
+**1-Calculate_AA_composition.py**: calculates amino acid fractions for human metabolic enzymes.
 
-**2-Calculate_AA_enrichment_scores.py**: computes amino acid enrichment scores for metabolic pathways
+**2-Calculate_AA_enrichment_scores.py**: computes amino acid enrichment scores for metabolic pathways.
 
-**3-Enrichment_analysis_functional_category.R**: performs enrichment analysis of functional categories for AArchetypes
+**3-Enrichment_analysis_functional_category.R**: tests for enrichment of functional categories within each AArchetype.
 
-**4-Classify_proteins.R**: classifies proteins into predefined categories
+**4-Classify_proteins.R**: classifies proteins into predefined categories.
 
-**5-PDB_to_3Di_sequence.R**: converts PDB structures of metabolic enzymes into 3Di sequences
+**5-PDB_to_3Di_sequence.R**: converts protein structures in PDB format into 3Di sequences.
 
-**6-Corr_AADistanceMatrix~3DiDistanceMatrix.R**: evaluates the correlation between the amino-acid distance matrix (AADistanceMatrix) and the 3Di distance matrix (3DiDistanceMatrix)
+**6-Corr_AADistanceMatrix~3DiDistanceMatrix.R**: calculates the correlation between the amino acid composition and 3Di sequence distance matrices.
 
 ## 2-AArchetype_in_other_organisms
-This section performs MDS dimensionality reduction on amino acid composition profiles of metabolic pathways across 10 organisms using MDS_AA_comp_organisms.R. Relevant data are stored in the `data/` directory.
+
+**Download_uniprot_proteomes.R**: downloads proteomes from UniProt for the organisms included in the analysis.
+
+**KEGG_aaseq.R**: retrieves amino acid sequences from KEGG.
+
+**AA_composition.R**: calculates amino acid composition profiles for proteins across organisms.
+
+**AA_enrichment_score.R**: calculates amino acid enrichment scores for metabolic pathways in each organism.
+
+**MDS_organisms_pathways.R**: performs multidimensional scaling (MDS) on pathway amino acid composition profiles across organisms.
+
+**Organisms_SP_SC_MMP.R**: calculates the proportion of significantly enriched amino acids, silhouette coefficients, and max–min enrichment P values across organisms.
+
+**plot_SP_SC_MMP.R**: plots these three statistics across organisms.
+
+**Hyper_test.R**: performs hypergeometric tests for enrichment.
+
+**aarchetype_idr.R**: analyzes intrinsically disordered regions (IDRs) across AArchetypes.
+
+**AArchetype_idr1.R**: compares IDR patterns among AArchetypes.
+
+**idr_sp_p_pfam.R**: examines associations among IDR content, amino acid enrichment statistics, and Pfam family counts.
+
+**Organisms_SP_MMP_Pfam.R**: compares amino acid enrichment statistics with Pfam family counts across organisms.
+
+**plot_cluster_idr.R**: plots clustering results and IDR patterns in R.
+
+**plot_cluster_idr.m**: plots clustering results and IDR patterns in MATLAB.
+
+**plot_cluster_idr_separate.m**: generates separate plots of clustering results and IDR patterns.
+
+**plot_idr_pfam.m**: plots the relationship between IDR content and Pfam family counts.
 
 ## 3-Calculation_of_proteinCost_and_energyCost
-This section contains scripts for calculating protein cost and energy cost, located under `1-Protein_cost/` and `2-Energy_cost/`, respectively. Relevant data are stored in the `data/` directory.
+
+**1-Protein_cost/**: contains scripts that calculate the protein cost of amino acid biosynthesis.
+
+**2-Energy_cost/**: contains scripts that calculate the energy cost of amino acid biosynthesis.
 
 ## 4-Analysis_about_dietary_patterns
-This section compares amino acid composition profiles between human metabolic pathways and dietary patterns:
 
-**1-tSNE_of pathways+diets.R**: performs t-SNE embedding of amino acid compositions for pathways and diets
+**1-Human_AArchetypes_and_dietary_patterns.R**: compares the amino acid composition of human AArchetypes with that of human dietary patterns.
 
-**2-Dotplot_of_distance_pathways_diets.R**: generates a bubble plot showing the median distance in amino acid composition between human dietary patterns and AArchetypes
+**2-Diet_and_food_distances_to_AArchetype_A_enzymes.R**: calculates distances in amino acid composition between diets or individual foods and AArchetype A enzymes.
 
-Relevant data are stored in the `data/` directory.
+**3-Cross_species_comparisons_of_AArchetypes_and_human_diets.R**: compares AArchetypes across species with human diets.
 
-## 5-Analysis_about_IDR_and_LLPS
-This section includes scripts for GSEA (GSEA_metabolic_enzymes.R, GSEA_proteome.R) and provides the following datasets under the `data/` directory:
+**4-Animal_AArchetypes_and_experimental_diets.R**: compares the amino acid composition of animal AArchetypes with that of experimental diets.
 
-**1-human_protein_abundance.csv**
+## 5-Analysis_about_IDR
 
-**2-human_proteome_amino_acid_sequences.csv**
+**GSEA_metabolic_enzymes.R**: performs gene set enrichment analysis (GSEA) on human metabolic enzymes ranked by protein or energy cost.
 
-**3-protein_cost_and_energy_cost_human_metabolic_enzymes.csv**
+**GSEA_proteome.R**: performs GSEA on human proteins ranked by protein or energy cost across the proteome.
 
-**4-protein_cost_and_energy_cost_human_proteome.csv**
+## 6-IDR_externality_mathematical_model
 
-**5-IDR_annotations_human_proteome.csv**
-
-**6-subcellular_localization_annotations_human_proteome.csv**
-
-## 6-LLPS_economics_mathematical_model
-This section contains the implementation of the LLPS economics mathematical model (**LLPS_economics_mathematical_model.m**). Relevant data are stored in `data/` directory.
+**IDR_externality_mathematical_model.m**: models how the benefits and external costs of IDRs affect optimal amino acid composition and protein production under a fixed biosynthetic budget.

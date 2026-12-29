@@ -1,0 +1,3 @@
+>xla:100036781 K02270 cytochrome c oxidase subunit 7a | (RefSeq) cox7a2.L, cox7a2-a, cox7a2-b, cox7a2b, cox7al, cox7al1, coxviia-l, coxviial, viial; cytochrome c oxidase subunit 7A2 L homeolog (A)
+MLRNLLALRQISQRTISTSTRRSLQNKVPEKQKIFQEDNGIPVYLKGGVGDALLYRLTMG
+LTVLGTGYVLYELFTAAMPKKKN

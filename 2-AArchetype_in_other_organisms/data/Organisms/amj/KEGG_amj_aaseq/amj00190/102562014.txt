@@ -1,0 +1,2 @@
+>amj:102562014 K03957 NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 1 | (RefSeq) NDUFB1; NADH:ubiquinone oxidoreductase subunit B1 (A)
+MMLKVLKLMREYWALSLVPMGFVMGWWLDRRNDERLTSCRNRSMLFRRELKPGEEVTWK

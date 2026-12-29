@@ -1,0 +1,4 @@
+>carb:113732052 K03955 NADH dehydrogenase (ubiquinone) 1 alpha/beta subcomplex 1, acyl-carrier protein | (RefSeq) acyl carrier protein 1, mitochondrial-like (A)
+MASSALRSSILRHIRIPVSQTLTLNGSTKLGSVRFMSSHDDHLDKEEVIARVLDVVKSFP
+KVDPAKVTPDVHFQKDLGLDSLDTVEIVMALEEEFKLEIPDKEADKIDSCHLAIEYVYNH
+PMAG

@@ -1,0 +1,2 @@
+>carb:4421779 K02708 photosystem II cytochrome b559 subunit beta | psbF, CoarCp037; (RefSeq) photosystem II protein VI (A)
+MTIDRTYPIFTVRWLAVHGLAVPTVFFLGSISAMQFIQR

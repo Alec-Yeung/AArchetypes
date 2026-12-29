@@ -1,0 +1,2 @@
+>ani:ANID_20009 K02125 F-type H+-transporting ATPase subunit 8 | (RefSeq) ATP synthase subunit 8 (A)
+MPQLVPFFFVNQVVFAFIVLTVLIYAFSKYILPRLLRTYISRIYINKL

@@ -1,0 +1,3 @@
+>tsc:TSC_c03890 K05710 3-phenylpropionate/trans-cinnamate dioxygenase ferredoxin component | (GenBank) ferredoxin subunit of phenylpropionate dioxygenase (A)
+MWTPVAKLSELENGRLVVKRPEHRKPILLLYTGEEVFALEDICTHDDGPLHEGDVEDGQI
+VCPRHGARFDLKTGRQTLPAPRPVKVFPAKLEGDTILLDL

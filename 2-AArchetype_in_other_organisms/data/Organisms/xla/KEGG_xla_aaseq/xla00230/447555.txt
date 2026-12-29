@@ -1,0 +1,3 @@
+>xla:447555 K13760 retinal cone rhodopsin-sensitive cGMP 3',5'-cyclic phosphodiesterase subunit gamma | (RefSeq) pde6h.S, pde6h, pde6h-b, pde6hb, rcd3; phosphodiesterase 6H S homeolog (A)
+MNPSSPASSALAPINNTGGPTTPRKGPPKFKQRATRQFKSKPPKKGVKGFGDDIPGMEGL
+GTDITVICPWEAFGHLELHELAQFGII

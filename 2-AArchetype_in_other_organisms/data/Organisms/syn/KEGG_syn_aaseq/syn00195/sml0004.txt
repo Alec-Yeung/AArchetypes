@@ -1,0 +1,2 @@
+>syn:sml0004 K03689 cytochrome b6-f complex subunit 8 | (GenBank) ycf6; hypothetical protein (A)
+MDILTLGWVSVLVLFTWSISMVVWGRNGF

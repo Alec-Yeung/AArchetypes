@@ -1,0 +1,2 @@
+>carb:4421807 K02710 photosystem II PsbI protein | psbI, CoarCp005; (RefSeq) photosystem II protein I (A)
+MLTLKLFVYTVVIFFVSLFIFGFLSNDPGRNPGREE

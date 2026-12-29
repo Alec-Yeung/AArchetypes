@@ -1,0 +1,2 @@
+>carb:4421778 K02713 photosystem II PsbL protein | psbL, CoarCp036; (RefSeq) photosystem II protein L (A)
+MTQSNPNEQNVELNRTSLYWGLLLIFVLAVLFSNYFFN

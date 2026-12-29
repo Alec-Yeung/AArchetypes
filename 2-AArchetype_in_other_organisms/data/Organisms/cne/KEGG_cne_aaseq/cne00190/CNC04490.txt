@@ -1,0 +1,3 @@
+>cne:CNC04490 K03963 NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7 | (RefSeq) hypothetical protein (A)
+MTASTTASQTEMEAARVPLGWRDQCSALLIPLNVCRHKELYMPWKCEDERHGYEKCQYDD
+YIRRMKQLTRQKKEAAEAASEE

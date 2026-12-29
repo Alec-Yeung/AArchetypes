@@ -1,0 +1,3 @@
+>carb:113717319 K03963 NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 7 | (RefSeq) NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 7 (A)
+MEVPGSSKKMIATQEEMVEAKVPIPYRDQCAHLLIPLNKCRQAEFYLPWKCEDQRHSYEK
+CEYELVMERMLQMQKIREAEAKQKQGSPAQQPIPLIPKTANA

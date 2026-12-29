@@ -1,0 +1,3 @@
+>rtp:109928519 K05357 vitamin-K-epoxide reductase (warfarin-sensitive) [EC:1.17.4.4] | (RefSeq) vkorc1l1; vitamin K epoxide reductase complex subunit 1-like protein 1 (A)
+MLIRWGRGFGLVGIIFGKDSALNQPNSIYGLIFYILQMLLGMTVSAMAALILMTTSIVSV
+VGALYLSYILYFVLKDFCIICITTYLLNVTLFIINYKRLVYLNEAWKQQLQSKQE

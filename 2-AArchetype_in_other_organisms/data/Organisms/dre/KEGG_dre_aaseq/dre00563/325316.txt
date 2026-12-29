@@ -1,0 +1,4 @@
+>dre:325316 K03861 phosphatidylinositol N-acetylglucosaminyltransferase subunit P | (RefSeq) pigP; phosphatidylinositol N-acetylglucosaminyltransferase subunit P (A)
+MVMVENSPSPLPERAIYGFVLFLGAQLGFLLYVVWAFVPDSWLHAAGLTYWPQKYWALAG
+PIYLLVALSTCFVLLFGVNMMNTAPLASVDNITDAYGRSQRVDEDQPGAIPRLRDVSVSE
+MSRLFYL

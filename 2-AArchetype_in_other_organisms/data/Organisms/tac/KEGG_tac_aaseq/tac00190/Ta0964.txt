@@ -1,0 +1,3 @@
+>tac:Ta0964 K00339 NADH-quinone oxidoreductase subunit J [EC:7.1.1.2] | (GenBank) NADH dehydrogenase, chain J related protein (A)
+MIYTLIFSLIAIFLIAFSVMSVREKNLTHSVIYLFLFLIILASEFLFIGASFIAAVEVLV
+YIGAVVTILAFTVMLTGGKEIE

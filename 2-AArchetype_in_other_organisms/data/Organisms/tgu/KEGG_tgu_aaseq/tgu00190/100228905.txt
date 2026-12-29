@@ -1,0 +1,3 @@
+>tgu:100228905 K02272 cytochrome c oxidase subunit 7c | (RefSeq) COX7C; cytochrome c oxidase subunit 7C, mitochondrial (A)
+MLSAGVRRFATSAIRRSHYEEGPGKNLPFSVDNKWRLLAMMCVFFGSGFGAPFFIVRHQL
+LKK

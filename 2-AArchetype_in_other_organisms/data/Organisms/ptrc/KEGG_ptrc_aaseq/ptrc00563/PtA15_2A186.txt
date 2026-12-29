@@ -1,0 +1,3 @@
+>ptrc:PtA15_2A186 K09658 dolichol phosphate-mannose biosynthesis regulatory protein | (RefSeq) uncharacterized protein (A)
+MGNSDKQIGVAIFFIGSLAFSYYTLSALVVLLLPNNPTAAKYFLSYPVLLKIPTIGLVLF
+ISTVGTCISLLMIKEALKDNAKHQQRHARA

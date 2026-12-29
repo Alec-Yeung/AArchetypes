@@ -1,0 +1,3 @@
+>dre:100332034 K03959 NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 3 | (RefSeq) ndufb3; NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 3 (A)
+MGGDHGHAHGKTPLPDYRQWKWEGTPLEVVQKKLAGKGLRDPWARNEAWRYKGTFSIPIS
+LKDVFLRGFKYGFAAFVVSLAVEYTFFPPEKSKH

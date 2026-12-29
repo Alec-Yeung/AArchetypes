@@ -1,0 +1,3 @@
+>nmr:Nmar_0308 K05710 3-phenylpropionate/trans-cinnamate dioxygenase ferredoxin component | (GenBank) Rieske (2Fe-2S) domain protein (A)
+MGKIIAGKISDIPPGKMIKVSIDGRDILVANIDGEYCATDDSCTHSGASLSEGKLDGCVV
+TCGWHAAEFDCKTGKLVKFPAKIRDLTSYNVTVESDSVFVEM

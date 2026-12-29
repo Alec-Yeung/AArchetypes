@@ -1,0 +1,3 @@
+>dre:141386390 K03948 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 4 | (RefSeq) cytochrome c oxidase subunit NDUFA4-like (A)
+MEILRMMHRQAKKHPGLIPQFVFMSVGVCGASLYLIRLARGPHISWDRRNNPEPWNKLSP
+TQQLKLVAVTTDYKCLKKEGPDF

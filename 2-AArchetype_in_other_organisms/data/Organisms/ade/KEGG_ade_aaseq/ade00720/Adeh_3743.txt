@@ -1,0 +1,3 @@
+>ade:Adeh_3743 K02160 acetyl-CoA carboxylase biotin carboxyl carrier protein | (GenBank) Biotin/lipoyl attachment protein (A)
+MANVAAHITGTVVRIEKKPGDPVSPGDVLVVLESMKMEMPLEAEDGGTVQEVRCREGQSV
+TEGDVLLVVG

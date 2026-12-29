@@ -1,0 +1,3 @@
+>xla:447168 K03947 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 3 | (RefSeq) ndufa3.L, ndufa3; NADH:ubiquinone oxidoreductase subunit A3 L homeolog (A)
+MAAFGKVGTFLKNAWAKEPVITVSAAIGILAVAVPLVSPYTKYTALLNQSTPYNYPVPVR
+DDGNMPDVPGRPTEKLGPNLDWFKNM

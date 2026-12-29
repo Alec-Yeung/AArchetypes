@@ -1,0 +1,3 @@
+>gga:418118 K03958 NADH dehydrogenase (ubiquinone) 1 beta subcomplex subunit 2 | (RefSeq) NDUFB2; NADH dehydrogenase [ubiquinone] 1 beta subcomplex subunit 2, mitochondrial (A)
+MLASLGRSAGRLLRVGGVAAGRRHAGGEVHIEPRYRQFPELTRSQVVWSEVLSGFMWFWI
+LWHFWHSSDSVLGHFPYPDSSAWTDEELGIPPDDAE

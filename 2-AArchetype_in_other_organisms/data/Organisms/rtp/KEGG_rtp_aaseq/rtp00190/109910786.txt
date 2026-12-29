@@ -1,0 +1,3 @@
+>rtp:109910786 K03949 NADH dehydrogenase (ubiquinone) 1 alpha subcomplex subunit 5 | (RefSeq) ndufa5; NADH dehydrogenase [ubiquinone] 1 alpha subcomplex subunit 5 (A)
+MAGVMKKTTGLVGLAVAQNPHENLRILYSRILTVLQSLPQDVAYRKYTEQIINERLNLVK
+SERDVQKLEDKINCGQIEEVISQAENELSLAYKMAKWKPWEPLIEEAPHNQWKWPV

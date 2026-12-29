@@ -1,0 +1,2 @@
+>syn:sml0002 K02722 photosystem II PsbX protein | (GenBank) psbX; photosystem II PsbX protein (A)
+MTPSLANFLWSLVLGAAIVLIPATVGLIFISQKDKITRS

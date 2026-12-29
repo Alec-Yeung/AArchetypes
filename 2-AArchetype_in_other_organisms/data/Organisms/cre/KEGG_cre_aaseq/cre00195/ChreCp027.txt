@@ -1,0 +1,3 @@
+>cre:ChreCp027 K02724 photosystem II PsbZ protein | (RefSeq) psbZ; photosystem II protein Z (A)
+MTSILQVALLALIFVSFALVVGVPVVFATPNGWTDNKGAVFSGLSLWLLLVFVVGILNSF
+VV
